@@ -1,0 +1,3 @@
+[submodule "shard-sql-generator"]
+	path = shard-sql-generator
+	url = https://github.com/sunlife95/shard-sql-generator.git
